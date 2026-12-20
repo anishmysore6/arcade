@@ -1,4 +1,4 @@
-# ARCADE LAB
+# Arcade Lab 🕹️
 
 **ENGR-126 Project 20a**: four classic arcade games in one Python program, built with Pygame.
 
